@@ -1,0 +1,289 @@
+# .NET Core
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# .NET Standard
+artifacts/
+
+# .NET Framework
+bin/
+obj/
+*.dll
+*.exe
+*.app
+*.log
+*.cache
+*.msi
+*.pdb
+*.testresults
+TestResult.xml
+TestResults/
+
+# Visual Studio
+.vs/
+.vscode/
+.vscode-test/
+.vscode-test-*/**/*
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# Auto-generated files
+*.generated.cs
+Generated_Code/
+GeneratedFiles/
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]ppPackages/
+node_modules/
+packages/
+publish/
+TestResults/
+*.Cache
+*.diff
+*.patch
+
+# Npm package files
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# Entity Framework
+*.edmx
+*.edmx.diagram
+*.edmx.sql
+
+# SQL Server files
+*.mdf
+*.ldf
+*.ndf
+
+# Azure deployment files
+.swa
+
+# Code Coverage Reports
+coverage/
+*.coverage
+*.coveragexml
+_UpgradeReport_Files/
+Backup*/
+UpgradeLog*.XML
+
+# Windows image file caches
+Thumbs.db
+ehthumbs.db
+
+# Folder config file
+Desktop.ini
+
+# Recycle Bin used on file shares
+$RECYCLE.BIN/
+
+# VS Code directories
+.vscode/
+.history/
+
+# Rider IDE directories
+.idea/
+*.sln.iml
+
+# Windows Installer files
+*.cab
+*.msi
+*.msm
+*.msp
+
+# Windows shortcuts
+*.lnk
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+*.suo
+*.user
+.idea/
+.idea/Workspace.xml
+.idea/workspace.xml
+.idea/*/workspace.xml
+.idea/**/workspace.xml
+.idea/*/*/workspace.xml
+
+# Rider local history
+.idea/.idea.IC.*
+.idea/.idea*/
+.idea/.idea.jdk
+.idea/.idea.path.mac
+.idea/.idea.path.linux
+.idea/.idea.path.windows
+.idea/.idea.path.windows7
+
+# Rider add-ons
+.idea/.editorconfig
+.idea/.gitignore
+.idea/.name
+.idea/.nb-javac.properties
+.idea/.idea.netbeans.properties
+.idea/.clones
+.idea/.idea.ant.properties
+.idea/.nbattrs.properties
+.idea/.idea.kit.xml
+.idea/.nb-configuration.xml
+.idea/.url
+.idea/.project.xml
+.idea/.idea/*.html
+.idea/.idea.testHistory
+.idea/.idea.context.xml
+.idea/.idea.dirty.xml
+.idea/.idea.bak
+.idea/.idea.bak2
+.idea/.idea.bak.bak
+.idea/.idea.bak.bak.bak
+.idea/.idea.bak.backup
+.idea/.idea.bak.bak2.bak.bak.backup
+
+# Fody
+FodyWeavers.xml
+
+# paket
+paket-files/
+
+# Workaround for VSCode / VS / Unity issue
+.vscode/settings.json
+
+# Workaround for ASP.NET Core projects
+wwwroot/node_modules
+
+# ASP.NET Core SignalR
+*.db
+*.db-journal
+*.sqlite
+
+# Additional configurations
+.nuget/
+*.pyc
+*.pyo
+*.pyd
+
+# Resharper files
+*.DotSettings.user
+_Resharper*/
+resharper.xml
+
+# Rider files
+.idea/*
+*.DotSettings
+.idea/*/.editorconfig
+.idea/*/.gitignore
+.idea/*/.name
+.idea/*/.nb-javac.properties
+.idea/*/.idea.netbeans.properties
+.idea/*/.clones
+.idea/*/.idea.ant.properties
+.idea/*/.nbattrs.properties
+.idea/*/.idea.kit.xml
+.idea/*/.nb-configuration.xml
+.idea/*/.url
+.idea/*/.project.xml
+.idea/*/.idea/*.html
+.idea/*/.idea.testHistory
+.idea/*/.idea.context.xml
+.idea/*/.idea.dirty.xml
+.idea/*/.idea.bak
+.idea/*/.idea.bak2
+.idea/*/.idea.bak.bak
+.idea/*/.idea.bak.bak.bak
+.idea/*/.idea.bak.backup
+.idea/*/.idea.bak.bak2.bak.bak.backup
+.idea/*/.idea.bak.bak3.bak.bak.backup
+
+# Unity
+*.dylib
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+ProjectSettings/
+UserSettings/
+MemoryCaptures/
+Logs/
+ProjectSettings/
+UserSettings/
+MemoryCaptures/
+Logs/
+ProjectSettings/
+UserSettings/
+MemoryCaptures/
+Logs/
+Packages/
+build/
+Assets/AssetStoreTools
+
+# Optional add-ons
+!.gitignore
+!.gitattributes
+*.pidb
+*.sln.bin
+*.userprefs
+*.csproj.DotSettings.user
+*.csproj.DotSettings
+
+# Ignore other config files
+*.bak
+*.swp
+*.orig
+
+# Ignore backup files
+*.orig
+*.cache
+*.swp
+
+# Ignore JetBrains IDE config files
+.idea/
+
+# Ignore VS Code files
+.vscode/
+
+# Ignore NuGet packages
+*.nupkg
+
+# Ignore other development artifacts
+*.sublime-project
+*.sublime-workspace
+*.bak
+*.old
+*.backup
+*.swp
+
+# Ignore lock files
+.lock-wscript
+
+# Ignore node_modules and npm-debug.log
+node_modules/
+npm-debug.log*
+
+# Ignore yarn.lock and package-lock.json
+yarn.lock
+package-lock.json
+
+# Ignore test coverage reports
+coverage/
+
+# Ignore build results
+dist/
+build/
+out/
